@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Oswald:wght@200..700&family=Poetsen+One&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+  padding: 0px;
+  border: 0px;
+  margin: 0px;  
+}
+body{
+    background: #fff8f8;
+}
+header{
+    width: 100%;
+    height: 250px;
+    background: #ffecec;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+}
+#logo{
+    width: 260px;
+    height: 220px;
+    flex-wrap: wrap;
+}
+#loguito{
+    width: 260px;
+    height: 220px;
+}
+#letra1{
+    font-size: 25px;
+    font-family: "Poetsen One", sans-serif;
+}
+#boton{
+    width: 160px;
+    height: 60px;
+    font-size: 20px;
+    border-radius: 10%;
+    color: rgb(7, 7, 7);
+    font-family: "Poetsen One", sans-serif;
+    background: #F7B7C1;
+    flex-wrap: wrap;
+}
+nav{
+    width: 100%;
+    height: 70px;
+    background: #F7B7C1;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poetsen One", sans-serif;
+    flex-wrap: wrap;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    font-size: 30px;
+    gap: 30px;
+}
+nav ul li a{
+    text-decoration: none;
+    color: black;
+}
+a:hover{
+    color: white;
+}
+#contenedor{
+    width: 100%;
+    height: 200px;
+    background: #fff8f8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+h1{
+    font-size: 30px;
+    font-family: "Poetsen One", sans-serif;
+}
+#contenedor2{
+    width: 100%;
+    height: 900px;
+    background: red;
+    display: flex;
+}
+.cajaprincipal{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    background: #fff8f8;
+}
+.caja{
+    width: 280px;
+    height: 360px;
+    background: #ffecec;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.imagen{
+    width: 280px;
+    height: 290px;
+    border-radius: 10px;
+}
+.letra{
+    font-size: 25px;
+    text-align: center;
+    padding: 5px;
+}
+#contenedor3{
+    width: 100%;
+    height: 600px;
+     background: #ffecec;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+#caja2{
+    width: 500px;
+    height: 600px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+#minicajita{
+    width: 450px;
+    height: 550px;
+}
+.letra1{
+    font-family: "Poetsen One", sans-serif;
+    font-size: 30px;
+    text-align: center;
+    padding-top: 40px;
+}
+.letra2{
+    font-size: 25px;
+    text-align: center;
+    padding: 20px;
+}
+#botonn{
+    width: 160px;
+    height: 60px;
+    font-size: 20px;
+    margin-left: 150px;
+    background: #F7B7C1;
+    border-radius: 10%;
+    font-family: "Poetsen One", sans-serif;
+}
+#botonn a{
+    text-decoration: none;
+    color: black;
+}
+#caja3{
+    width: 500px;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+#imagen4{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+}
+#footer{
+    width: 100%;
+    height: 600px;
+    background: #ffecec;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    font-family: "Poetsen One", sans-serif;
+    flex-wrap: wrap;
+  }
+.footerr{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    width: 100%;
+    background: #fff8f8;
+    gap: 25px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+h3{
+  font-size: 30px;
+}
+p{
+  font-size: 20px;
+}
+.footer-menu{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.footer-menu a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+    flex-wrap: wrap;
+    color: black;
+}
+.footer-menu a:hover{
+    color:#F7B7C1;
+}
+.info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+.final{
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background: #fff8f8;
+}
+.final p{
+    font-size: 20px;
+    flex-wrap: wrap;
+}
